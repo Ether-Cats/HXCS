@@ -1,0 +1,12 @@
+name: hxcs
+version: '1.0'
+main: top.etca.hxcs.hxcs
+api-version: '1.21'
+commands:
+  hxcs:
+    description: 打开玩家互传菜单
+    aliases: [tpa, tpmenu]
+  hxcsaccept:
+    description: 接受传送请求 (隐藏命令)
+  hxcsdeny:
+    description: 拒绝传送请求 (隐藏命令)
